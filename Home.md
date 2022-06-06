@@ -1,9 +1,67 @@
 Welcome to the cifojava2022-6 wiki!
 
 
+# Spring Boot Projects `JPA Inherence` strategies
+
 
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
 |  universalPlanes| Server | Basic Spring Boot Project | [Done]() |
-|  inherencejpa | Server-Inherence | Inhrence with `JPA` and UML | [Done]() |
+|  JpaInherenceLibrary | Server-Inherence | Inhrence with `JPA` and UML | [To-do]() |
+|  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and `UML` **Single Table with Discriminator** | [To-do]() |
+|  JpaInherenceLibrary2 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [To-do]() |
+|  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
 
+
+## (0) Basic Spring Boot project
+<details>
+<summary>Universal Planes</summary>
+
+
+* Preliminary works:
+  * Create project on [Spring Init](https://start.spring.io/)
+  
+* [version 1.0]() : spring boot executions
+
+</details>
+
+## (1) Inhrence with `JPA` and `UML` **Single Table with Discriminator**
+<details>
+<summary>JpaInherenceLibrary</summary>
+
+- Base project:
+  - POM
+  - Book, BookItem, RareBook and Auhtor
+  - DataBase H2
+  - Application.properties
+  - Command Line Runner with methods to test
+  - @Entity, @CrudRepository JPA 2.0, @Component
+
+
+- New Topis
+ - How to code @MapperSuperclass
+
+
+           @MappedSuperclass
+           public abstract class Book {}
+
+
+          @Entity(name="BookItem")
+          @Table(name="BOOK_ITEM_TABLE")
+          public class BookItem extends Book {
+          
+          @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+          @JoinTable(name = "AUTHOR_BOOK_JOIN_TABLE",
+            joinColumns = { @JoinColumn(name = "BOOK_FK" )},
+            inverseJoinColumns = { @JoinColumn(name = "AUTHOR_FK" )})
+          private Set<Author>authors = new HashSet<Author>();}
+ 
+
+
+          @Entity(name="Author")
+          @Table(name="AUTHOR_TABLE")
+          public class Author {}
+
+
+[JpaInherenceLibrary]()
+</details>
