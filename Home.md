@@ -25,7 +25,13 @@ Welcome to the cifojava2022-6 wiki!
 
 </details>
 
-## (0) Inhrence with `JPA` and `UML` **MappedSuperclass**
+
+***
+
+
+# Inhrence with `JPA` and `UML`
+
+## (0) `MappedSuperclass` Inhrence JPA
 <details>
 <summary>JpaInherenceLibrary</summary>
 
@@ -40,7 +46,7 @@ Welcome to the cifojava2022-6 wiki!
 
 
 - New Topics
- - How to code `@MapperSuperclass`
+  - How to code `@MapperSuperclass`
 
 
           @MappedSuperclass
@@ -57,7 +63,11 @@ Welcome to the cifojava2022-6 wiki!
                inverseJoinColumns = { @JoinColumn(name = "AUTHOR_FK" )})
              private Set<Author>authors = new HashSet<Author>();
           }
+
  
+          @Entity(name="RareItem")
+          @Table(name="RARE_ITEM_TABLE")
+          public class RareItem extends Book {}
 
 
           @Entity(name="Author")
@@ -70,21 +80,22 @@ Welcome to the cifojava2022-6 wiki!
 
 </details>
 
-## (1) Inhrence with `JPA` and `UML` **Single Table with Discriminator**
+## (1) `Single Table with Discriminator` Inhrence JPA
 <details>
 <summary>JpaInherenceLibrary1</summary>
 
 - Base project:
   - POM
-  - Book, BookItem, RareBook and Auhtor
+  - @Entity: `ItemBook`, `RareBook` and `Auhtor`
+  - Non-@Entiyt: `Book`
   - DataBase H2
   - Application.properties
   - Command Line Runner with methods to test
-  - @Entity, @CrudRepository JPA 2.0, @Component
+  - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
 
 
 - New Topics
- - How to code `@Inheritance(strategy = InheritanceType.SINGLE_TABLE)`
+  - How to code `@Inheritance(strategy = InheritanceType.SINGLE_TABLE)`
 
 
            @Entity
@@ -117,5 +128,102 @@ Welcome to the cifojava2022-6 wiki!
           public class Author {}
 
 
-[JpaInherenceLibrary1]()
+[version 1.0]() : JpaInherenceLibrary1
+</details>
+
+## (2) `Joined Table` Inhrence JPA 
+<details>
+<summary>JpaInherenceLibrary2</summary>
+
+- Base project:
+  - POM
+  - @Entity: `ItemBook`, `RareBook`, `Auhtor` and `Book`
+  - DataBase H2
+  - Application.properties
+  - Command Line Runner with methods to test
+  - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
+
+
+- New Topics
+  - How to code ` @Inheritance(strategy = InheritanceType.JOINED)`
+
+
+          
+          @Entity
+          @Table(name="BOOK_TABLE")
+          @Inheritance(strategy = InheritanceType.JOINED)
+          public class Book {}
+
+
+          @Entity(name="BookItem")
+          @Table(name="BOOK_ITEM_TABLE")
+          @PrimaryKeyJoinColumn(name = "bookItemId")
+          public class BookItem extends Book {
+          
+          @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+          @JoinTable(name = "AUTHOR_BOOK_JOIN_TABLE",
+            joinColumns = { @JoinColumn(name = "BOOK_FK" )},
+            inverseJoinColumns = { @JoinColumn(name = "AUTHOR_FK" )})
+          private Set<Author>authors = new HashSet<Author>();}
+ 
+
+          @Entity(name="RareItem")
+          @Table(name="RARE_ITEM_TABLE")
+          @PrimaryKeyJoinColumn(name = "rareItemId")
+          public class RareItem extends Book {}
+
+
+          @Entity(name="Author")
+          @Table(name="AUTHOR_TABLE")
+          public class Author {}
+
+
+[verison 1.0]() : JpaInherenceLibrary2
+</details>
+
+## (3) `Table per class` Inhrence JPA 
+<details>
+<summary>JpaInherenceLibrary3</summary>
+
+- Base project:
+  - POM
+  - @Entity: `ItemBook`, `RareBook`, `Auhtor` and `Book`
+  - DataBase H2
+  - Application.properties
+  - Command Line Runner with methods to test
+  - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
+
+- New Topics
+  - How to code ` @Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)`
+
+
+          
+          @Entity
+          @Table(name="BOOK_TABLE")
+          @@Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)
+          public class Book {}
+
+
+          @Entity(name="BookItem")
+          @Table(name="BOOK_ITEM_TABLE")
+          public class BookItem extends Book {
+          
+          @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+          @JoinTable(name = "AUTHOR_BOOK_JOIN_TABLE",
+            joinColumns = { @JoinColumn(name = "BOOK_FK" )},
+            inverseJoinColumns = { @JoinColumn(name = "AUTHOR_FK" )})
+          private Set<Author>authors = new HashSet<Author>();}
+ 
+
+          @Entity(name="RareItem")
+          @Table(name="RARE_ITEM_TABLE")
+          public class RareItem extends Book {}
+
+
+          @Entity(name="Author")
+          @Table(name="AUTHOR_TABLE")
+          public class Author {}
+
+
+[version 1.0]() : JpaInherenceLibrary3
 </details>
