@@ -21,7 +21,7 @@ Welcome to the cifojava2022-6 wiki!
 * Preliminary works:
   * Create project on [Spring Init](https://start.spring.io/)
   
-* [version 1.0]() : spring boot executions
+* [version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/universalplanes) : spring boot executions
 
 </details>
 
@@ -65,7 +65,9 @@ Welcome to the cifojava2022-6 wiki!
           public class Author {}
 
 
-[JpaInherenceLibrary](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary)
+- Versions
+[JpaInherenceLibrary](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project
+
 </details>
 
 ## (1) Inhrence with `JPA` and `UML` **Single Table with Discriminator**
