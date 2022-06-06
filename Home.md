@@ -46,10 +46,10 @@ There are **three inheritance strategies** defined from the [InheritanceType](ht
 * and table per class is an optional feature of the JPA spec, **so not all providers may support it**. 
 * in joined strategy each class in the hierarchy is mapped to its table.
 
-MAPPEd SUPERCLASS
+MAPPED SUPERCLASS
 
 * JPA also defines a mapped superclass concept defined through the [@MappedSuperclass](https://docs.oracle.com/javaee/7/api/javax/persistence/MappedSuperclass.html) annotation or the `<mapped-superclass>` element. 
-* A mapped superclass** is not a persistent class**, but allows common mappings to be defined for its subclasses.
+* A mapped superclass **is not a persistent class**, but allows common mappings to be defined for its subclasses.
 
 
 
