@@ -31,9 +31,9 @@ Welcome to the cifojava2022-6 wiki!
 
 # Inhrence with `JPA` and `UML`
 
-**Inheritance** is a fundamental concept of POO, but Relational databases **have no concept of inheritance** neither NoSQL (MongoDB, DymamoDB), so persisting [inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance) in a SQL and NoSQL database _is its own particular way._  
+**Inheritance** is a fundamental concept of POO, but Relational databases **have no concept of inheritance** neither NoSQL (MongoDB, DymamoDB), so persisting [inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance) in a SQL and NoSQL database _has its own particular way._  
 
-Because relational databases have no concept of inheritance, there is no standard way of implementing inheritance in database, _so the hardest part of persisting inheritance is choosing how to represent the inheritance in the database._
+> Because relational databases have no concept of inheritance, there is no standard way of implementing inheritance in database, _so the hardest part of persisting inheritance is choosing how to represent the inheritance in the database._
 
 JPA defines several inheritance mechanisms, mainly defined though the [@Inheritance](https://docs.oracle.com/javaee/7/api/javax/persistence/Inheritance.html) annotation or the `<inheritance>` element.
 
