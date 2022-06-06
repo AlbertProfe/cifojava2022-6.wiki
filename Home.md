@@ -42,7 +42,7 @@ There are **three inheritance strategies** defined from the [InheritanceType](ht
 1. TABLE_PER_CLASS
 1. JOINED
 
-* Single table inheritance is the default,
+* Single table inheritance is the default with discriminator values,
 * and table per class is an optional feature of the JPA spec, **so not all providers may support it**. 
 * in joined strategy each class in the hierarchy is mapped to its table.
 
