@@ -25,9 +25,52 @@ Welcome to the cifojava2022-6 wiki!
 
 </details>
 
-## (1) Inhrence with `JPA` and `UML` **Single Table with Discriminator**
+## (0) Inhrence with `JPA` and `UML` **MappedSuperclass**
 <details>
 <summary>JpaInherenceLibrary</summary>
+
+- Base project:
+  - POM
+  - @Entity: `ItemBook`, `RareBook` and `Auhtor`
+  - Non-@Entiyt: `Book`
+  - DataBase H2
+  - Application.properties
+  - Command Line Runner with methods to test
+  - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
+
+
+- New Topics
+ - How to code `@MapperSuperclass`
+
+
+          @MappedSuperclass
+          public abstract class Book {}
+
+
+          @Entity(name="BookItem")
+          @Table(name="ITEM_BOOK_TABLE")
+          public class ItemBook extends Book {
+          
+             @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+             @JoinTable(name = "AUTHOR_BOOK_JOIN_TABLE",
+               joinColumns = { @JoinColumn(name = "BOOK_FK" )},
+               inverseJoinColumns = { @JoinColumn(name = "AUTHOR_FK" )})
+             private Set<Author>authors = new HashSet<Author>();
+          }
+ 
+
+
+          @Entity(name="Author")
+          @Table(name="AUTHOR_TABLE")
+          public class Author {}
+
+
+[JpaInherenceLibrary](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary)
+</details>
+
+## (1) Inhrence with `JPA` and `UML` **Single Table with Discriminator**
+<details>
+<summary>JpaInherenceLibrary1</summary>
 
 - Base project:
   - POM
