@@ -51,6 +51,9 @@ MAPPED SUPERCLASS
 * JPA also defines a mapped superclass concept defined through the [@MappedSuperclass](https://docs.oracle.com/javaee/7/api/javax/persistence/MappedSuperclass.html) annotation or the `<mapped-superclass>` element. 
 * A mapped superclass **is not a persistent class**, but allows common mappings to be defined for its subclasses.
 
+![Entity Inheritance]( https://drive.google.com/uc?id=1zDupRF_e-Sr7ZpBo8tPw5uQI79RDS-vh)
+
+
 Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-Class-Inheritance.html), [logicbig](https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/mapped-super-class.html), [Java Persistence/Inheritance wikibooks](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance) and 
 [apache](https://openjpa.apache.org/builds/2.2.0/apache-openjpa/docs/jpa_overview_mapping_inher.html) 
 
