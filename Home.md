@@ -83,16 +83,20 @@ Welcome to the cifojava2022-6 wiki!
   - @Entity, @CrudRepository JPA 2.0, @Component
 
 
-- New Topis
- - How to code @MapperSuperclass
+- New Topics
+ - How to code `@Inheritance(strategy = InheritanceType.SINGLE_TABLE)`
 
 
-           @MappedSuperclass
+           @Entity
+           @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
+           @DiscriminatorColumn(name="BOOK_TYPE", 
+                 discriminatorType = DiscriminatorType.STRING)
            public abstract class Book {}
 
 
           @Entity(name="BookItem")
           @Table(name="BOOK_ITEM_TABLE")
+          @DiscriminatorValue(value= "ITEMBOOK")
           public class BookItem extends Book {
           
           @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
@@ -102,11 +106,16 @@ Welcome to the cifojava2022-6 wiki!
           private Set<Author>authors = new HashSet<Author>();}
  
 
+          @Entity(name="RareItem")
+          @Table(name="RARE_ITEM_TABLE")
+          @DiscriminatorValue(value= "REAREBOOK")
+          public class RareItem extends Book {}
+
 
           @Entity(name="Author")
           @Table(name="AUTHOR_TABLE")
           public class Author {}
 
 
-[JpaInherenceLibrary]()
+[JpaInherenceLibrary1]()
 </details>
