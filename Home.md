@@ -159,7 +159,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Versions
   - [JpaInherenceLibrary1 v 1.0]() : repo create project
-  - [JpaInherenceLibrary1 v 1.1]() : 
+  - [JpaInherenceLibrary1 v 1.1]() : not using `author` just inherence without relatonship @ManyToMany
 
 </details>
 
@@ -211,7 +211,8 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           public class Author {}
 
 
-[version 1.0]() : JpaInherenceLibrary1
+[version 1.0]() : JpaInherenceLibrary2
+
 </details>
 
 ## (3) `Joined Table` Inhrence JPA 
@@ -261,7 +262,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           public class Author {}
 
 
-[verison 1.0]() : JpaInherenceLibrary2
+[verison 1.0]() : JpaInherenceLibrary3
 </details>
 
 ## (4) `Table per class` Inhrence JPA 
@@ -308,5 +309,5 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           public class Author {}
 
 
-[version 1.0]() : JpaInherenceLibrary3
+[version 1.0]() : JpaInherenceLibrary4
 </details>
