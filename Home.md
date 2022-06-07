@@ -73,7 +73,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 
 - New Topics
-  - How to code `@MapperSuperclass`
+  - How to code `@MappedSuperclass`
 
 
           @MappedSuperclass
@@ -103,7 +103,8 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 
 - Versions
-[JpaInherenceLibrary](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project
+  - [JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project
+  - [JpaInherenceLibrary v 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517) : without @MappedSuperClass and @Entity superclass
 
 </details>
 
@@ -129,7 +130,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
            @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
            @DiscriminatorColumn(name="BOOK_TYPE", 
                  discriminatorType = DiscriminatorType.STRING)
-           public abstract class Book {}
+           public class Book {}
 
 
           @Entity(name="BookItem")
