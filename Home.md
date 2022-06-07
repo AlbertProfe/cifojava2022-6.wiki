@@ -7,10 +7,11 @@ Welcome to the cifojava2022-6 wiki!
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
 |  universalPlanes| Server | Basic Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/universalplanes) |
-|  JpaInherenceLibrary | Server-Inherence | Inhrence with `JPA` and UML **MappedSuperClass** | [To-do](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) |
-|  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and `UML` **Single Table with Discriminator** | [To-do]() |
-|  JpaInherenceLibrary2 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [To-do]() |
-|  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
+|  JpaInherenceLibrary | Server-Inherence | Inhrence with `JPA` and `UML` | [To-do]() |
+|  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and UML **MappedSuperClass** | [To-do](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) |
+|  JpaInherenceLibrary2 | Server-Inherence | Inhrence with `JPA` and `UML` **Single Table with Discriminator** | [To-do]() |
+|  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [To-do]() |
+|  JpaInherenceLibrary4 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
 
 
 ## (0) Basic Spring Boot project
@@ -57,10 +58,59 @@ MAPPED SUPERCLASS
 Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-Class-Inheritance.html), [logicbig](https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/mapped-super-class.html), [Java Persistence/Inheritance wikibooks](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance) and 
 [apache](https://openjpa.apache.org/builds/2.2.0/apache-openjpa/docs/jpa_overview_mapping_inher.html) 
 
-
-## (0) `MappedSuperclass` Inhrence JPA
+## (0) `@Entity` Inhrence JPA
 <details>
-<summary>JpaInherenceLibrary</summary>
+<summary>JpaInherenceLibrary0</summary>
+
+- Base project:
+  - POM
+  - @Entity: `ItemBook`, `RareBook` and `Auhtor`
+  - @Entiyt: `Book`
+  - DataBase H2
+  - Application.properties
+  - Command Line Runner with methods to test
+  - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
+
+
+- New Topics
+  - How to code `inherence` and JPA uses **SINGLE_TABLE strategy by default**
+
+
+          @Entity
+          public class Book {}
+
+
+          @Entity(name="BookItem")
+          public class ItemBook extends Book {
+          
+             @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+             @JoinTable(name = "AUTHOR_BOOK_JOIN_TABLE",
+               joinColumns = { @JoinColumn(name = "BOOK_FK" )},
+               inverseJoinColumns = { @JoinColumn(name = "AUTHOR_FK" )})
+             private Set<Author>authors = new HashSet<Author>();
+          }
+
+ 
+          @Entity(name="RareItem")
+          public class RareItem extends Book {}
+
+
+          @Entity(name="Author")
+          @Table(name="AUTHOR_TABLE")
+          public class Author {}
+
+
+- Versions
+  - [JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project
+  - [JpaInherenceLibrary v 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
+
+</details>
+
+
+
+## (1) `MappedSuperclass` Inhrence JPA
+<details>
+<summary>JpaInherenceLibrary1</summary>
 
 - Base project:
   - POM
@@ -108,9 +158,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 </details>
 
-## (1) `Single Table with Discriminator` Inhrence JPA
+## (2) `Single Table with Discriminator` Inhrence JPA
 <details>
-<summary>JpaInherenceLibrary1</summary>
+<summary>JpaInherenceLibrary2</summary>
 
 - Base project:
   - POM
@@ -159,9 +209,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 [version 1.0]() : JpaInherenceLibrary1
 </details>
 
-## (2) `Joined Table` Inhrence JPA 
+## (3) `Joined Table` Inhrence JPA 
 <details>
-<summary>JpaInherenceLibrary2</summary>
+<summary>JpaInherenceLibrary3</summary>
 
 - Base project:
   - POM
@@ -209,9 +259,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 [verison 1.0]() : JpaInherenceLibrary2
 </details>
 
-## (3) `Table per class` Inhrence JPA 
+## (4) `Table per class` Inhrence JPA 
 <details>
-<summary>JpaInherenceLibrary3</summary>
+<summary>JpaInherenceLibrary4</summary>
 
 - Base project:
   - POM
