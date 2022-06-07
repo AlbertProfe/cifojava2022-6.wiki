@@ -98,7 +98,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Entity(name="Author")
           @Table(name="AUTHOR_TABLE")
           public class Author {}
-
+   
 
 - Versions
   - ~~[JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project, @MappedSuperClass and in (1)~~
@@ -123,7 +123,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 
 - New Topics
-  - How to code `@MappedSuperclass`
+  - How to code `@MappedSuperclass` and `@ManyToMany` **author**
 
 
           @MappedSuperclass
@@ -150,6 +150,11 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Entity(name="Author")
           @Table(name="AUTHOR_TABLE")
           public class Author {}
+
+  - With @Mappersuperclass **any relationship can't be done**
+
+      ![wiht]( https://drive.google.com/uc?id=1r5X1ZnGXb_e-nobKxviNFDpA2eNW_D-2)
+
 
 
 - Versions
