@@ -102,7 +102,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Versions
   - ~~[JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project, @MappedSuperClass and in (1)~~
-  - [JpaInherenceLibrary v 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
+  - [JpaInherenceLibrary v 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517/jpainherencelibrary) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
 
 </details>
 
