@@ -59,7 +59,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 - Base project:
   - POM
   - @Entity: `ItemBook`, `RareBook` and `Auhtor`
-  - @Entiyt: `Book`
+  - @Entity: `Book`
   - DataBase H2
   - Application.properties
   - Command Line Runner with methods to test
