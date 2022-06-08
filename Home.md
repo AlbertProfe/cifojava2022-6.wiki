@@ -8,7 +8,7 @@ Welcome to the cifojava2022-6 wiki!
 | ------------- | ------------- | ------------- | ------------- 
 |  universalPlanes| Server | Basic Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/universalplanes) |
 |  JpaInherenceLibrary | Server-Inherence | Inhrence with `JPA` and `UML` @Entity | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) |
-|  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and UML **MappedSuperClass** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary1) |
+|  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and `UML` **MappedSuperClass** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary1) |
 |  JpaInherenceLibrary2 | Server-Inherence | Inhrence with `JPA` and `UML` **Single Table with Discriminator** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary2) |
 |  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [To-do]() |
 |  JpaInherenceLibrary4 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
