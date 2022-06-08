@@ -101,8 +101,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
    
 
 - Versions
-  - ~~[JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : repo create project, @MappedSuperClass and in (1)~~
-  - [JpaInherenceLibrary v 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517/jpainherencelibrary) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
+  - [JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517/jpainherencelibrary) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
 
 </details>
 
@@ -154,12 +153,17 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
   - With @Mappersuperclass **any relationship can't be done**
 
       ![wiht]( https://drive.google.com/uc?id=1r5X1ZnGXb_e-nobKxviNFDpA2eNW_D-2)
+  
+  - With @Mappersuperclass 
 
+      ![@Mappersuperclass ]( https://drive.google.com/uc?id=1t3Z1Xx1nH2v2FkSMaG_J8cIij4RV_3gd)
 
 
 - Versions
-  - [JpaInherenceLibrary1 v 1.0]() : repo create project
-  - [JpaInherenceLibrary1 v 1.1]() : not using `author` just inherence without relatonship @ManyToMany
+  - [JpaInherenceLibrary1 v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary1) : not using `author` just inherence without relatonship @ManyToMany
+
+
+
 
 </details>
 
