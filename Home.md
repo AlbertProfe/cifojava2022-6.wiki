@@ -13,6 +13,10 @@ Welcome to the cifojava2022-6 wiki!
 |  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [To-do]() |
 |  JpaInherenceLibrary4 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
 
+* there is no @Service neither @Controller
+* so, they are basically back-end projects
+* all work with @CrudRepository
+
 
 ## (0) Basic Spring Boot project
 <details>
