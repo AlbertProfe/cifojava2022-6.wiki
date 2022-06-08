@@ -173,7 +173,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Base project:
   - POM
-  - @Entity: `ItemBook`, `RareBook` and `Auhtor`
+  - @Entity: `Book`, `ItemBook`, `RareBook` and `Auhtor`
   - Non-@Entiyt: `Book`
   - DataBase H2
   - Application.properties
@@ -214,6 +214,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Table(name="AUTHOR_TABLE")
           public class Author {}
 
+ - With @Inheritance and **SINGLE_TABLE** 
+
+      ![@Inheritance ]( https://drive.google.com/uc?id=18nfiKnQaim4-lTD21iBwy313Daxtv73H)
 
 [version 1.0]() : JpaInherenceLibrary2
 
