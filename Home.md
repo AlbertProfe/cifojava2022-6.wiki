@@ -18,17 +18,7 @@ Welcome to the cifojava2022-6 wiki!
 * all work with @CrudRepository
 
 
-## (0) Basic Spring Boot project
-<details>
-<summary>Universal Planes</summary>
 
-
-* Preliminary works:
-  * Create project on [Spring Init](https://start.spring.io/)
-  
-* [version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/universalplanes) : spring boot executions
-
-</details>
 
 
 ***
@@ -321,4 +311,20 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 
 [version 1.0]() : JpaInherenceLibrary4
+</details>
+
+
+***
+
+
+## (0) Basic Spring Boot project
+<details>
+<summary>Universal Planes</summary>
+
+
+* Preliminary works:
+  * Create project on [Spring Init](https://start.spring.io/)
+  
+* [version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/universalplanes) : spring boot executions
+
 </details>
