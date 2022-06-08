@@ -142,13 +142,13 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Table(name="AUTHOR_TABLE")
           public class Author {}
 
-  - With @Mappersuperclass **any relationship can't be done**
+  - With @MappedSuperclass **any relationship can't be done**
 
-      ![wiht]( https://drive.google.com/uc?id=1r5X1ZnGXb_e-nobKxviNFDpA2eNW_D-2)
+      ![With @MappedSuperclass]( https://drive.google.com/uc?id=1r5X1ZnGXb_e-nobKxviNFDpA2eNW_D-2)
   
-  - With @Mappersuperclass 
+  - With @MappedSuperclass, one SuperClass and two SubClasses: 
 
-      ![@Mappersuperclass ]( https://drive.google.com/uc?id=1t3Z1Xx1nH2v2FkSMaG_J8cIij4RV_3gd)
+      ![With @MappedSuperclass]( https://drive.google.com/uc?id=1t3Z1Xx1nH2v2FkSMaG_J8cIij4RV_3gd)
 
 
 - Versions
