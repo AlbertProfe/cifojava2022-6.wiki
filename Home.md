@@ -218,7 +218,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
       ![@Inheritance ]( https://drive.google.com/uc?id=18nfiKnQaim4-lTD21iBwy313Daxtv73H)
 
-[version 1.0]() : JpaInherenceLibrary2
+[version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary2) : JpaInherenceLibrary2, SINGLE_TABLE strategy
 
 </details>
 
