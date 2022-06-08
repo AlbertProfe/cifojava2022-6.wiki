@@ -58,10 +58,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Base project:
   - POM
-  - @Entity: `ItemBook`, `RareBook` and `Auhtor`
-  - @Entity: `Book`
-  - DataBase H2
-  - Application.properties
+  - @Entity: `Book` (SuperClass), `ItemBook`, `RareBook` and `Auhtor`
+  - `n:m` :  `Book`<> `Auhtor`
+  - DataBase H2: application.properties
   - Command Line Runner with methods to test
   - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
 
@@ -108,9 +107,8 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 - Base project:
   - POM
   - @Entity: `ItemBook`, `RareBook` and `Auhtor`
-  - Non-@Entiyt: `Book`
-  - DataBase H2
-  - Application.properties
+  - Non-@Entity: `Book`
+  - DataBase H2: application.properties
   - Command Line Runner with methods to test
   - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
 
@@ -167,10 +165,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Base project:
   - POM
-  - @Entity: `Book`, `ItemBook`, `RareBook` and `Auhtor`
-  - Non-@Entiyt: `Book`
-  - DataBase H2
-  - Application.properties
+  - @Entity: `Book` (SuperClass), `ItemBook`, `RareBook` and `Auhtor`
+  - `n:m` :  `Book`<> `Auhtor`
+  - DataBase H2 : application.properties
   - Command Line Runner with methods to test
   - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
 
@@ -222,9 +219,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Base project:
   - POM
-  - @Entity: `ItemBook`, `RareBook`, `Auhtor` and `Book`
-  - DataBase H2
-  - Application.properties
+  - @Entity: `Book` (SuperClass), `ItemBook`, `RareBook` and `Auhtor`
+  - `n:m` :  `Book`<> `Auhtor`
+  - DataBase H2 : application.properties
   - Command Line Runner with methods to test
   - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
 
@@ -272,9 +269,9 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 - Base project:
   - POM
-  - @Entity: `ItemBook`, `RareBook`, `Auhtor` and `Book`
-  - DataBase H2
-  - Application.properties
+  - @Entity: `Book` (SuperClass), `ItemBook`, `RareBook` and `Auhtor`
+  - `n:m` :  `Book`<> `Auhtor`
+  - DataBase H2 : application.properties
   - Command Line Runner with methods to test
   - @CrudRepository JPA 2.0, @Component (`CommandLineRunner`) and @Test (`Jupiter`)
 
