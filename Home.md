@@ -1,5 +1,9 @@
-Welcome to the cifojava2022-6 wiki!
+![With @MappedSuperclass]( https://drive.google.com/uc?id=18HyAd8JLsXhSQK32E-JKz6Hse7llxY_9)
 
+
+***
+
+Welcome to the cifojava2022-6 wiki!
 
 # Spring Boot Projects `JPA Inherence` strategies
 
