@@ -265,7 +265,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
  - With @Inheritance and **JOINED** 
 
-      ![@Inheritance JOINED]( https://drive.google.com/uc?id=1BpxaW7fV_kh4PyFWn3i49nG4SqnKYpAE)
+      ![@Inheritance JOINED](https://drive.google.com/uc?id=1BpxaW7fV_kh4PyFWn3i49nG4SqnKYpAE)
 
 
 
@@ -315,9 +315,10 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Table(name="AUTHOR_TABLE")
           public class Author {}
 
-- With @Inheritance and **TABLE_PER_CLAS** 
+- With @Inheritance and **TABLE_PER_CLASS** 
 
-      ![@Inheritance TABLE_PER_CLASS]( https://drive.google.com/uc?id=1ixCe2sRmIsS_9w7bPkmcdyBZmhKa3GtX)
+
+![@Inheritance TABLE PER CLASS](https://drive.google.com/uc?id=1ixCe2sRmIsS_9w7bPkmcdyBZmhKa3GtX)
 
 
 [version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary4) : JpaInherenceLibrary4
