@@ -291,7 +291,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           
           @Entity
           @Table(name="BOOK_TABLE")
-          @@Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)
+          @Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)
           public class Book {}
 
 
