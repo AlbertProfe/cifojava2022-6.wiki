@@ -100,7 +100,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
    
 
 - Versions
-  - [JpaInherenceLibrary v 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/81bb09521673a4f28e89288a02f9f3cc1d038517/jpainherencelibrary) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
+  - [JpaInherenceLibrary v 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) : without @MappedSuperClass and @Entity superclass, **Single Table strategy is applied BY DEFAULT**
 
 </details>
 
@@ -215,7 +215,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
       ![@Inheritance ]( https://drive.google.com/uc?id=18nfiKnQaim4-lTD21iBwy313Daxtv73H)
 
-[version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary2) : JpaInherenceLibrary2, SINGLE_TABLE strategy
+[version 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary2) : JpaInherenceLibrary2, SINGLE_TABLE strategy
 
 </details>
 
@@ -275,7 +275,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 
 
 
-[verison 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary3) : JpaInherenceLibrary3
+[verison 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary3) : JpaInherenceLibrary3
 </details>
 
 ## (4) `Table per class` Inhrence JPA 
@@ -327,7 +327,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
 ![@Inheritance TABLE PER CLASS](https://drive.google.com/uc?id=1ixCe2sRmIsS_9w7bPkmcdyBZmhKa3GtX)
 
 
-[version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary4) : JpaInherenceLibrary4
+[version 1.1](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary4) : JpaInherenceLibrary4
 </details>
 
 
