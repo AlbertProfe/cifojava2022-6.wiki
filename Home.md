@@ -11,7 +11,7 @@ Welcome to the cifojava2022-6 wiki!
 |  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and `UML` **MappedSuperClass** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary1) |
 |  JpaInherenceLibrary2 | Server-Inherence | Inhrence with `JPA` and `UML` **Single Table with Discriminator** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary2) |
 |  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary3) |
-|  JpaInherenceLibrary4 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
+|  JpaInherenceLibrary4 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary4) |
 
 * there is no @Service neither @Controller
 * so, they are basically back-end projects
@@ -316,7 +316,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           public class Author {}
 
 
-[version 1.0]() : JpaInherenceLibrary4
+[version 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary4) : JpaInherenceLibrary4
 </details>
 
 
