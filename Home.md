@@ -1,4 +1,6 @@
-![With @MappedSuperclass]( https://drive.google.com/uc?id=18HyAd8JLsXhSQK32E-JKz6Hse7llxY_9)
+**JUST IN IMAGES!!!**
+
+![typo:bug]( https://drive.google.com/uc?id=18HyAd8JLsXhSQK32E-JKz6Hse7llxY_9)
 
 
 ***
