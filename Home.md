@@ -10,7 +10,7 @@ Welcome to the cifojava2022-6 wiki!
 |  JpaInherenceLibrary | Server-Inherence | Inhrence with `JPA` and `UML` @Entity | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary) |
 |  JpaInherenceLibrary1 | Server-Inherence | Inhrence with `JPA` and `UML` **MappedSuperClass** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary1) |
 |  JpaInherenceLibrary2 | Server-Inherence | Inhrence with `JPA` and `UML` **Single Table with Discriminator** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary2) |
-|  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [To-do]() |
+|  JpaInherenceLibrary3 | Server-Inherence | Inhrence with `JPA` and `UML` **Joined Table** | [Done](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary3) |
 |  JpaInherenceLibrary4 | Server-Inherence | Inhrence with `JPA` and `UML` **Table per class** | [To-do]() |
 
 * there is no @Service neither @Controller
@@ -234,12 +234,15 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Entity
           @Table(name="BOOK_TABLE")
           @Inheritance(strategy = InheritanceType.JOINED)
+          @DiscriminatorColumn(name="BOOK_TYPE",
+                 discriminatorType = DiscriminatorType.STRING)
           public class Book {}
 
 
           @Entity(name="BookItem")
           @Table(name="BOOK_ITEM_TABLE")
           @PrimaryKeyJoinColumn(name = "bookItemId")
+          @DiscriminatorValue(value= "ITEMBOOK")
           public class BookItem extends Book {
           
           @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
@@ -252,6 +255,7 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Entity(name="RareItem")
           @Table(name="RARE_ITEM_TABLE")
           @PrimaryKeyJoinColumn(name = "rareItemId")
+          @DiscriminatorValue(value= "RAREBOOK")
           public class RareItem extends Book {}
 
 
@@ -259,8 +263,13 @@ Links: [orientdb](https://orientdb.com/docs/2.2.x/Teleporter-Table-Per-Concrete-
           @Table(name="AUTHOR_TABLE")
           public class Author {}
 
+ - With @Inheritance and **JOINED** 
 
-[verison 1.0]() : JpaInherenceLibrary3
+      ![@Inheritance JOINED]( https://drive.google.com/uc?id=1BpxaW7fV_kh4PyFWn3i49nG4SqnKYpAE)
+
+
+
+[verison 1.0](https://github.com/AlbertProfe/cifojava2022-6/tree/main/jpainherencelibrary3) : JpaInherenceLibrary3
 </details>
 
 ## (4) `Table per class` Inhrence JPA 
